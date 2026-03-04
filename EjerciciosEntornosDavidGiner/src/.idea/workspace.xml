@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="f707a605-c93f-4c12-8256-becc81b517c3" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/main/java/org/example/StoreManager/AppStoreManager.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/main/java/org/example/StoreManager/Cliente.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/main/java/org/example/StoreManager/Plataformas.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/main/java/org/example/StoreManager/Videojuego.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "Davizako56"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/Davizako56/EntornosDavidGiner",
+    "accountId": "199db5fa-30ae-4a72-943d-4d7c6d66090b"
+  }
+}]]></component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 1
+}]]></component>
+  <component name="ProjectId" id="3AU6dfRkZ2AdnSHeyzHCkExbzJO" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/2smrb/Repositorio/EntornosDavidGiner/EjerciciosEntornosDavidGiner/src"
+  }
+}]]></component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="f707a605-c93f-4c12-8256-becc81b517c3" name="Changes" comment="" />
+      <created>1772634890320</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1772634890320</updated>
+    </task>
+    <servers />
+  </component>
+</project>
