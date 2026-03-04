@@ -10,7 +10,11 @@ public class AppStoreManager {
 
     public static void main(String[] args) {
 
+        Cliente cliente = new Cliente("David", "Giner");
+        cliente.toString();
         imprimirMenu();
+
+
 
     }
 

@@ -7,8 +7,8 @@ public class Cliente {
     static Scanner entrada = new Scanner(System.in);
 
     private static int contador = 0;
-    private static final String formato_fecha = "d{1,2}\\/d{1,2}\\/d{1,4}";
-    private static final String formato_email = "^[A-Z][a-z]@gmail.com$";
+    private static final String formato_fecha = "\\d{1,2}/\\d{1,2}/\\d{1,4}";
+    private static final String formato_email = "^[A-Za-z0-9+_.-]+@gmail.com$";
 
     private int id;
     private String nombre;
@@ -20,13 +20,13 @@ public class Cliente {
     private int año;
     private ArrayList<Videojuego> listaVideojuegos;
 
-    public Cliente(String nombre, String apellidos, String email) {
+    public Cliente(String nombre, String apellidos) {
 
         contador++;
         setId();
         this.nombre = nombre;
         this.apellidos = apellidos;
-        this.email = email;
+        introducirEmail();
         introducirFecha();
         fecha_registro = LocalDate.of(año, mes, dia);
         listaVideojuegos = new ArrayList<>();
